@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" data-floor-id="3" data-width-m="80.0" data-height-m="50.0" data-scale-px-per-m="10.0" data-origin-lat="37.3861" data-origin-lng="-122.0839" data-meters-per-deg-lat="110984.866272" data-meters-per-deg-lng="88559.668170">
+  <metadata>
+    <georeference floor="3" crs="EPSG:4326" width_m="80.0" height_m="50.0" svg_scale="10.0" sw_lat="37.3861" sw_lng="-122.0839" ne_lat="37.38655051" ne_lng="-122.08299665" formula_x_svg="x_m * 10" formula_y_svg="(50.0 - y_m) * 10" />
+  </metadata>
+  <style>
+    .bg { fill: #ffffff; }
+    .shell { fill: #fafafa; stroke: #2c3e50; stroke-width: 3; }
+    .grid { stroke: #e5e8e8; stroke-width: 0.6; stroke-dasharray: 2,2; }
+    .zone { stroke: #34495e; stroke-width: 1.5; }
+    .door { stroke: #e67e22; stroke-width: 3; stroke-linecap: round; }
+    .label { font-family: Arial, Helvetica, sans-serif; font-size: 10px; font-weight: 600; fill: #1f2d3d; text-anchor: middle; }
+    .sublabel { font-family: Arial, Helvetica, sans-serif; font-size: 8px; fill: #5d6d7e; text-anchor: middle; }
+    .title { font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: 700; fill: #1b2631; }
+    .coord { font-family: monospace; font-size: 8px; fill: #7f8c8d; }
+  </style>
+  <rect class="bg" x="0" y="0" width="800" height="500" />
+  <rect class="shell" x="20" y="20" width="760" height="460" />
+  <!-- 10m Coordinate Grid -->
+  <g id="grid">
+    <line class="grid" x1="100.0" y1="20" x2="100.0" y2="480" />
+    <text class="coord" x="100.0" y="493" text-anchor="middle">10m</text>
+    <line class="grid" x1="200.0" y1="20" x2="200.0" y2="480" />
+    <text class="coord" x="200.0" y="493" text-anchor="middle">20m</text>
+    <line class="grid" x1="300.0" y1="20" x2="300.0" y2="480" />
+    <text class="coord" x="300.0" y="493" text-anchor="middle">30m</text>
+    <line class="grid" x1="400.0" y1="20" x2="400.0" y2="480" />
+    <text class="coord" x="400.0" y="493" text-anchor="middle">40m</text>
+    <line class="grid" x1="500.0" y1="20" x2="500.0" y2="480" />
+    <text class="coord" x="500.0" y="493" text-anchor="middle">50m</text>
+    <line class="grid" x1="600.0" y1="20" x2="600.0" y2="480" />
+    <text class="coord" x="600.0" y="493" text-anchor="middle">60m</text>
+    <line class="grid" x1="700.0" y1="20" x2="700.0" y2="480" />
+    <text class="coord" x="700.0" y="493" text-anchor="middle">70m</text>
+    <line class="grid" x1="20" y1="400.0" x2="780" y2="400.0" />
+    <text class="coord" x="4" y="403.0">10m</text>
+    <line class="grid" x1="20" y1="300.0" x2="780" y2="300.0" />
+    <text class="coord" x="4" y="303.0">20m</text>
+    <line class="grid" x1="20" y1="200.0" x2="780" y2="200.0" />
+    <text class="coord" x="4" y="203.0">30m</text>
+    <line class="grid" x1="20" y1="100.0" x2="780" y2="100.0" />
+    <text class="coord" x="4" y="103.0">40m</text>
+  </g>
+  <g id="zones">
+    <g id="zone-301" data-zone-id="301" data-zone-name="R&amp;D Lab West" data-zone-type="lab" data-x-min="2" data-y-min="2" data-x-max="34" data-y-max="22" data-lat-min="37.38611802" data-lng-min="-122.08387742" data-lat-max="37.38629823" data-lng-max="-122.08351608">
+      <rect class="zone" x="20.0" y="280.0" width="320.0" height="200.0" fill="#e8f6f3" />
+      <text class="label" x="180.0" y="378.0">R&amp;D Lab West</text>
+      <text class="sublabel" x="180.0" y="390.0">ID: 301 (32x20m)</text>
+      <line class="door" x1="172.0" y1="280.0" x2="188.0" y2="280.0" />
+    </g>
+    <g id="zone-302" data-zone-id="302" data-zone-name="Design Studio" data-zone-type="workspace" data-x-min="34" data-y-min="2" data-x-max="54" data-y-max="22" data-lat-min="37.38611802" data-lng-min="-122.08351608" data-lat-max="37.38629823" data-lng-max="-122.08329024">
+      <rect class="zone" x="340.0" y="280.0" width="200.0" height="200.0" fill="#fef5e7" />
+      <text class="label" x="440.0" y="378.0">Design Studio</text>
+      <text class="sublabel" x="440.0" y="390.0">ID: 302 (20x20m)</text>
+      <line class="door" x1="432.0" y1="280.0" x2="448.0" y2="280.0" />
+    </g>
+    <g id="zone-303" data-zone-id="303" data-zone-name="Executive Suites" data-zone-type="office" data-x-min="54" data-y-min="2" data-x-max="78" data-y-max="22" data-lat-min="37.38611802" data-lng-min="-122.08329024" data-lat-max="37.38629823" data-lng-max="-122.08301924">
+      <rect class="zone" x="540.0" y="280.0" width="240.0" height="200.0" fill="#eaf2f8" />
+      <text class="label" x="660.0" y="378.0">Executive Suites</text>
+      <text class="sublabel" x="660.0" y="390.0">ID: 303 (24x20m)</text>
+      <line class="door" x1="652.0" y1="280.0" x2="668.0" y2="280.0" />
+    </g>
+    <g id="zone-304" data-zone-id="304" data-zone-name="Central Corridor F3" data-zone-type="corridor" data-x-min="2" data-y-min="22" data-x-max="78" data-y-max="28" data-lat-min="37.38629823" data-lng-min="-122.08387742" data-lat-max="37.38635229" data-lng-max="-122.08301924">
+      <rect class="zone" x="20.0" y="220.0" width="760.0" height="60.0" fill="#f4f6f7" />
+      <text class="sublabel" x="400.0" y="253.0">Central Corridor F3 (Main Spine)</text>
+    </g>
+    <g id="zone-305" data-zone-id="305" data-zone-name="Server Room / Data Ctr" data-zone-type="restricted" data-x-min="2" data-y-min="28" data-x-max="24" data-y-max="48" data-lat-min="37.38635229" data-lng-min="-122.08387742" data-lat-max="37.38653249" data-lng-max="-122.083629">
+      <rect class="zone" x="20.0" y="20.0" width="220.0" height="200.0" fill="#fadbd8" />
+      <text class="label" x="130.0" y="118.0">Server Room / Data Ctr</text>
+      <text class="sublabel" x="130.0" y="130.0">ID: 305 (22x20m)</text>
+      <line class="door" x1="122.0" y1="220.0" x2="138.0" y2="220.0" />
+    </g>
+    <g id="zone-306" data-zone-id="306" data-zone-name="Quiet Focus Pods" data-zone-type="workspace" data-x-min="24" data-y-min="28" data-x-max="36" data-y-max="48" data-lat-min="37.38635229" data-lng-min="-122.083629" data-lat-max="37.38653249" data-lng-max="-122.08349349">
+      <rect class="zone" x="240.0" y="20.0" width="120.0" height="200.0" fill="#ebf5fb" />
+      <text class="label" x="300.0" y="118.0">Quiet Focus Pods</text>
+      <text class="sublabel" x="300.0" y="130.0">ID: 306 (12x20m)</text>
+      <line class="door" x1="292.0" y1="220.0" x2="308.0" y2="220.0" />
+    </g>
+    <g id="zone-307" data-zone-id="307" data-zone-name="Elevator &amp; Stairs F3" data-zone-type="vertical" data-x-min="36" data-y-min="28" data-x-max="44" data-y-max="36" data-lat-min="37.38635229" data-lng-min="-122.08349349" data-lat-max="37.38642437" data-lng-max="-122.08340316">
+      <rect class="zone" x="360.0" y="140.0" width="80.0" height="80.0" fill="#d6dbdf" />
+      <text class="label" x="400.0" y="178.0">Elevator &amp; Stairs F3</text>
+      <text class="sublabel" x="400.0" y="190.0">ID: 307 (8x8m)</text>
+      <line class="door" x1="392.0" y1="220.0" x2="408.0" y2="220.0" />
+    </g>
+    <g id="zone-308" data-zone-id="308" data-zone-name="Restrooms F3" data-zone-type="utility" data-x-min="44" data-y-min="28" data-x-max="52" data-y-max="36" data-lat-min="37.38635229" data-lng-min="-122.08340316" data-lat-max="37.38642437" data-lng-max="-122.08331283">
+      <rect class="zone" x="440.0" y="140.0" width="80.0" height="80.0" fill="#ebedef" />
+      <text class="label" x="480.0" y="178.0">Restrooms F3</text>
+      <text class="sublabel" x="480.0" y="190.0">ID: 308 (8x8m)</text>
+      <line class="door" x1="472.0" y1="220.0" x2="488.0" y2="220.0" />
+    </g>
+    <g id="zone-309" data-zone-id="309" data-zone-name="Security Ops Center" data-zone-type="security" data-x-min="36" data-y-min="36" data-x-max="52" data-y-max="48" data-lat-min="37.38642437" data-lng-min="-122.08349349" data-lat-max="37.38653249" data-lng-max="-122.08331283">
+      <rect class="zone" x="360.0" y="20.0" width="160.0" height="120.0" fill="#fdebd0" />
+      <text class="label" x="440.0" y="78.0">Security Ops Center</text>
+      <text class="sublabel" x="440.0" y="90.0">ID: 309 (16x12m)</text>
+      <line class="door" x1="392.0" y1="220.0" x2="408.0" y2="220.0" />
+    </g>
+    <g id="zone-310" data-zone-id="310" data-zone-name="Innovation Lab" data-zone-type="lab" data-x-min="52" data-y-min="28" data-x-max="66" data-y-max="48" data-lat-min="37.38635229" data-lng-min="-122.08331283" data-lat-max="37.38653249" data-lng-max="-122.08315474">
+      <rect class="zone" x="520.0" y="20.0" width="140.0" height="200.0" fill="#e8f6f3" />
+      <text class="label" x="590.0" y="118.0">Innovation Lab</text>
+      <text class="sublabel" x="590.0" y="130.0">ID: 310 (14x20m)</text>
+      <line class="door" x1="582.0" y1="220.0" x2="598.0" y2="220.0" />
+    </g>
+    <g id="zone-311" data-zone-id="311" data-zone-name="Sky Lounge" data-zone-type="amenity" data-x-min="66" data-y-min="28" data-x-max="78" data-y-max="48" data-lat-min="37.38635229" data-lng-min="-122.08315474" data-lat-max="37.38653249" data-lng-max="-122.08301924">
+      <rect class="zone" x="660.0" y="20.0" width="120.0" height="200.0" fill="#eafaf1" />
+      <text class="label" x="720.0" y="118.0">Sky Lounge</text>
+      <text class="sublabel" x="720.0" y="130.0">ID: 311 (12x20m)</text>
+      <line class="door" x1="712.0" y1="220.0" x2="728.0" y2="220.0" />
+    </g>
+  </g>
+  <text class="title" x="24" y="14">Floor 3 — Executive, R&amp;D &amp; Data Center</text>
+  <text class="coord" x="778" y="14" text-anchor="end">NE: (37.386551, -122.082997)</text>
+  <text class="coord" x="24" y="495">SW Origin (0,0): (37.386100, -122.083900)</text>
+  <g id="north-arrow" transform="translate(755, 45)">
+    <polygon points="0,-12 5,4 0,0 -5,4" fill="#2c3e50" />
+    <text class="label" x="0" y="15">N</text>
+  </g>
+</svg>

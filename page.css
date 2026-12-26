@@ -1,0 +1,11 @@
+:root { color-scheme: dark; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; background: #0b1220; color: #e2e8f0; font: 16px/1.4 system-ui, sans-serif; }
+header { display: flex; align-items: center; gap: 16px; padding: 8px 16px; }
+h1 { margin: 0 auto 0 0; font-size: 18px; }
+h1 small { color: #94a3b8; font-weight: 400; }
+.open { padding: 6px 14px; border: 1px solid #475569; border-radius: 6px; cursor: pointer; }
+.open:hover, .open:focus-within { border-color: #7dd3fc; }
+.open input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+main { flex: 1; display: flex; align-items: center; justify-content: center; }
+canvas { display: block; width: min(100vw, calc((100vh - 90px) * 16 / 9)); height: auto; aspect-ratio: 16 / 9; }
+#say { margin: 0; padding: 4px 16px; min-height: 22px; color: #fde68a; }

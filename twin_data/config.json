@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Horizon Tech Hub",
+  "floors": [
+    { "id": 1, "name": "Ground floor", "svg": "svgs/floor_1.svg", "width": 80, "depth": 50, "scale": 10, "height": 0 },
+    { "id": 2, "name": "Second floor", "svg": "svgs/floor_2.svg", "width": 80, "depth": 50, "scale": 10, "height": 4 },
+    { "id": 3, "name": "Third floor", "svg": "svgs/floor_3.svg", "width": 80, "depth": 50, "scale": 10, "height": 8 }
+  ],
+  "recording": "parquet/files.json",
+  "rules": {
+    "restricted": [{ "zone": 305, "allow": ["Facilities/Security", "Researcher", "Lab Diagnostic Cart"] }],
+    "sensitive": { "zones": [102, 111, 305], "minutes": 20 },
+    "near": 2
+  }
+}

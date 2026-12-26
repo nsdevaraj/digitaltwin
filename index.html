@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <title>LittleA Twin: replay a recording</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./page.css">
+  <script type="module" src="./page.mjs"></script>
+</head>
+<body>
+  <header>
+    <h1>LittleA Twin <small>replay</small></h1>
+    <label class="open">Open a recording's folder<input id="folder" type="file" webkitdirectory></label>
+  </header>
+  <main><canvas id="stage" tabindex="0" aria-label="The building and everybody in it"></canvas></main>
+  <p id="say" role="status">Starting…</p>
+</body>
+</html>
